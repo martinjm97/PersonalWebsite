@@ -36,6 +36,7 @@ class HomePage extends Component {
         <h2 className="nameTitle">Impulse: Momentously Fast, General, and Portable Probabilistic Programming via Compiler Augmentation</h2>
         <img src={require("../images/impulse.png")} className="projectImg" />
         <p className="projectText"> Siyuan Brant Qian, Vimarsh Sathia, Jesse Michel, William S. Moses<br></br>
+          OOPSLA 2027<br></br>
           PLDI 2026 SRC (1st Place, Graduate Category)
         </p>
         <br></br>
